@@ -1,0 +1,13 @@
+# 本地真实配置（含账号、密码、Token、推送密钥等），禁止提交
+config.json
+
+# 运行时数据与日志（含设备 ICCID、运行记录），不提交
+data/
+logs/
+*.log
+
+# 依赖与系统文件
+node_modules/
+.env
+.DS_Store
+Thumbs.db
